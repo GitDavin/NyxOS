@@ -1,8 +1,8 @@
-NyxOS (nyx kernel)
+# NyxOS (nyx kernel)
 
 A lightweight, bare-metal x86 operating system written from scratch in C and x86 Assembly. It boots directly via GRUB Multiboot with zero Linux dependencies and features a custom interactive shell, an in-memory filesystem (ramfs), a live package/kernel updater (nyxpkg), a built-in neofetch, and custom BSOD crash handlers.
 
-Features
+# Features
 
 • Custom Bare-Metal Kernel (nyx): Freestanding 32-bit x86 protected-mode kernel with zero host OS dependencies.
 • Interactive Shell (nyx@nyxos:~$): PS/2 keyboard driver with Shift key support, screen scrolling, and live color themes (green, cyan, amber).
@@ -13,7 +13,7 @@ Features
 	• Booting with less than 8 MB of RAM triggers INSUFFICIENT_RAM_PANIC (0x00000004).
 	• Deleting system32 (rm system32 or del system32) triggers CRITICAL_SYSTEM32_DELETED (0x00000032).
 
-Quick Start (How to Run nyxos.iso)
+# Quick Start (How to Run nyxos.iso)
 
 
 QEMU
@@ -52,7 +52,7 @@ clear	Clear the VGA screen
 reboot	Reboot the machine
 
 
-Building from Source
+# Building from Source
 
 If you want to compile nyxos.iso yourself on Linux/ChromeOS, you need nasm, gcc (gcc-multilib), ld, grub-pc-bin, and xorriso:
 bash
@@ -64,6 +64,6 @@ cp kernel.bin isodir/boot/kernel.bin
 grub-mkrescue -o nyxos.iso isodir
 Use code with caution.
 
-License
+# License
 
 This project is licensed under the MIT License.
